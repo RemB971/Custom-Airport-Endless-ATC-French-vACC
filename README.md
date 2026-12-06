@@ -8,3 +8,6 @@ To add custom airport you have to :
 2 Find the "Location" folder, you can find it by going to the settings in your game, about, locations (or import on your mobile)
 3 Drop the custom airport file you want
 4 Enjoy !
+
+I strongly advise you to set Runway to Runway E in the display settings to enjoy the file
+Coast and airspace colors can be changed in the settings
