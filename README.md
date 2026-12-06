@@ -1,6 +1,7 @@
 # Custom-Airport-Endless-ATC-French-vACC
 Repository for Custom Airport for Endless ATC. Feel free to ask permission to add any other airport
 
+You can find the files in the appropriate file 
 
 To add custom airport you have to :
 1 Own the payware version of endless ATC
