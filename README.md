@@ -10,4 +10,5 @@ To add custom airport you have to :
 4 Enjoy !
 
 I strongly advise you to set Runway to Runway E in the display settings to enjoy the file
+
 Coast and airspace colors can be changed in the settings
